@@ -66,7 +66,7 @@ The table reflects the existing interactive diagram. **Mazda** refers to the 24-
 | Rear-right speaker + | 22 | 1V | 15 |
 | Rear-right speaker − | 24 | 1X | 16 |
 
-The source diagram appears to mislabel **Mazda pin 24**; the Mazda 3 BL service information identifies it as rear-right speaker negative. Keep all speaker negative wires separate from chassis/power ground. Mazda CAN pins 15 and 17 are not the two steering-control connections in this diagram.
+The source diagram appears to mislabel **Mazda pin 24**; the Mazda 3 BL service information identifies it as rear-right speaker negative. Keep all speaker negative wires separate from chassis/power ground. Mazda CAN pins 15 and 17 are not the two steering-control connections in this diagram; because the NVA-SD8110 leaves those CAN lines unconnected and uses its own display, the car's upper-right dashboard display no longer shows the radio station. The Android donor plug in this build also has no wire populated at **Mazda pin 9** (`1I`, vehicle speed signal for `SENSE` pin 8); radio audio, steering controls, and the reversing camera work without it.
 
 ### Camera and reverse signal
 
@@ -94,6 +94,8 @@ The page separates **source-derived pin mappings**, the **owner-observed install
 
 - One model-year 2010 Mazda 3 BL without Bose has been demonstrated; other trims and vehicle years need their own pin verification.
 - Left steering wheel volume, station, and mode buttons work. The steering wheel MUTE button did not respond; support for it on this retrofit has not been established. Right-side controls were not established as a supported function and are not diagnosed here.
+- The upper-right dashboard display no longer shows radio station information because the original radio sent it over CAN (`15` and `17`), which the NVA-SD8110 does not connect.
+- The Android donor connector has no wire at Mazda pin 9 (`1I`, speed signal), so `SENSE` pin 8 is left unconnected.
 - GPS has not been connected because the available adapter does not mate. Navigation reception and the SD card remain untested.
 - Centre-console AUX is a proposed branch, not part of the confirmed installation.
 - The saved MazdaSpeed diagram, Reddit photos, and eBay photo are third-party images. Their redistribution permission has not been confirmed. Resolve image rights before publishing the copied images. Choose a licence for the original code/text before calling the repository open source.
