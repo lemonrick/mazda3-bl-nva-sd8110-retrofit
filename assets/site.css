@@ -1,0 +1,171 @@
+@font-face{font-family:"Barlow Condensed";src:url("fonts/barlow-condensed-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url("fonts/barlow-condensed-latin-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+:root{
+  --ground:#edf2f1;--paper:#fff;--ink:#172e37;--muted:#4d6670;--line:#cbd9dc;
+  --shell:#152d37;--blue:#205d69;--blue-soft:#e5f0f0;
+  --amber:#a54a22;--amber-soft:#fff0e4;--green:#246e58;--green-soft:#e5f3eb;
+  --focus:#e47a42;--display:"Barlow Condensed","Arial Narrow",sans-serif;
+}
+body{background:var(--ground);font-family:"IBM Plex Sans",sans-serif;line-height:1.55}
+button,input,select{font-family:inherit}
+button{border-radius:9px}
+button:hover{background:#e8f0ef;border-color:#7ea4a9}
+a{color:#126174;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#b24d22}
+h1,h2,h3{font-family:var(--display);letter-spacing:.005em}
+h1{font-size:46px;line-height:1.03;font-weight:700}
+h2{font-size:34px;line-height:1.1;font-weight:700}
+h3{font-size:23px;line-height:1.1;font-weight:600}
+::selection{background:#b8dedb;color:#102a30}
+*{scrollbar-color:#8faeb2 #e4ecec}
+
+.header{background:#142d36;border-top:5px solid #e47a42;padding:29px max(32px,calc((100vw - 1456px)/2));box-shadow:0 8px 26px #0002}
+.brand{gap:20px}
+.brand>svg{width:54px;height:54px;flex:none;stroke:#eaa16f;background:#24434c;border:1px solid #55727a;border-radius:14px;padding:9px}
+.brand p{color:#b6d0d4;font-size:14px;letter-spacing:.02em;margin-top:4px}
+.header-button{background:transparent;color:#f0f7f6;border:1px solid #68858c;padding:10px 17px}
+.header-button:hover{background:#31515b;color:#fff;border-color:#a6c1c4}
+main{max-width:1512px;padding-top:34px}
+.intro{margin-bottom:19px}
+.intro p{font-size:17px;color:#4b6369;line-height:1.55}
+.intro strong{display:block;font:700 42px/1.02 var(--display);letter-spacing:.005em;color:#183741;margin-bottom:5px}
+.project-status{display:flex;align-items:center;gap:12px;padding:12px 16px;margin:0 0 21px;background:#dcebea;border:0;border-radius:10px;color:#285760}
+.project-status:before{content:"";width:9px;height:9px;flex:none;border-radius:50%;background:#2b8f70;box-shadow:0 0 0 4px #2b8f7026}
+.project-status strong{font-weight:600;color:#17434c}
+
+.radio-swap{background:#1b3640;border:0;border-radius:17px;padding:21px 24px 19px;margin-bottom:17px;box-shadow:0 12px 28px #0002}
+.radio-swap h2{font-size:25px;line-height:1.1;color:#f5f8f7;margin:0 0 17px}
+.radio-swap .front-photos{max-width:850px;gap:18px;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}
+.radio-swap img{height:210px;background:#29464f;border-radius:10px;object-fit:cover}
+.radio-swap figure:first-child img{object-position:center 35%}
+.radio-swap figcaption{color:#c4d5d7;font-size:12px;margin-top:9px}
+.radio-swap figcaption strong{color:#fff}
+.radio-swap .photo-credit{color:#aec8cc;margin:12px 0 0}
+.radio-swap a{color:#aadbe1}
+.swap-arrow{color:#eaa16f;margin-top:85px;font-size:29px}
+.reference-photo{margin-bottom:22px;border:1px solid var(--line);border-radius:11px;background:#fff}
+.reference-photo summary{color:#205b67;font-weight:600}
+
+.categories{gap:4px;border:0;background:#dce8e8;border-radius:11px;padding:5px;margin-bottom:19px}
+.categories button{min-height:44px;border:0;border-radius:8px;padding:9px 15px;color:#34535a;font-size:14px}
+.categories button:hover{background:#c9dcdd;color:#163c47}
+.categories button[aria-pressed=true]{background:#173b46;color:#fff;box-shadow:0 2px 7px #0f303a25}
+.categories button span{font-variant-numeric:tabular-nums;opacity:.75}
+.verification{background:#fff2e8;border:1px solid #efcfb6;border-radius:10px;padding:13px 17px;gap:13px;color:#754019;margin-bottom:20px}
+.verification svg{stroke:#a95a2d}
+.verification button{border-color:#c9926b;color:#85451e}
+.verification button:hover{background:#fbe5d4;color:#703415}
+
+.workspace{border:0;border-radius:17px;background:#fff;box-shadow:0 14px 36px #0001;grid-template-columns:248px minmax(0,1fr)}
+.wire-list{background:#1c3943;border-right:0;padding:26px 14px;color:#f5f9f8}
+.wire-list h2{font-size:25px;margin:0 9px 8px;color:#fff}
+.wire-list>p{color:#b4cdd0;font-size:13px;line-height:1.5;margin:0 9px 18px}
+.wire-button{color:#dce9e9;border-color:transparent;min-height:66px}
+.wire-button:hover{background:#2c4b55;border-color:#52727c;color:#fff}
+.wire-button[aria-pressed=true]{background:#e8f3f0;border-color:#e8f3f0;color:#153c45}
+.wire-index{border-color:#9fb9be;color:#dce9e9}
+.wire-button[aria-pressed=true] .wire-index{background:#ce6d38;border-color:#ce6d38;color:#fff}
+.wire-button.done .wire-index{background:#2d8569;border-color:#2d8569}
+.wire-copy small{color:#a7c0c5}
+.wire-button[aria-pressed=true] .wire-copy small{color:#50717a}
+.list-help{border-color:#58727b;color:#b4cdd0}
+.list-help strong{color:#fff}
+.work{padding:30px 32px 24px}
+.step-label{color:#6c8289;font-size:13px;margin-bottom:3px}
+.connection-heading h2{font-size:39px;line-height:1.02;color:#1b3943}
+.step-arrows button{border-color:#c5d8d9;color:#285763}
+.route{background:#e6f0ef;border-radius:10px;color:#1d5964;margin:22px 0 30px;padding:15px 18px;font-size:16px}
+.route svg{color:#d06d37}
+.connector-title{margin-bottom:4px}
+.connector-title h3{font-size:25px;color:#1b3e49}
+.connector-title span{font-size:12px;color:#597079}
+.connector-subtitle{color:#607780;margin-bottom:13px}
+.mode-tools{display:inline-flex;background:#e4ecec;border:1px solid #d0dddd;border-radius:10px;padding:3px;gap:2px;margin-bottom:11px}
+.mode-tools button{border:0;background:transparent;min-height:34px;padding:5px 11px;border-radius:7px;color:#49676e}
+.mode-tools button[aria-pressed=true]{background:#194651;color:#fff}
+.mode-tools button:hover:not([aria-pressed=true]){background:#d2e2e2}
+.view-tools{gap:8px;margin-bottom:13px}
+.view-tools button{min-height:35px;border-color:#c8d9db;color:#355c65;background:#fff}
+.view-tools button[aria-pressed=true]{background:#2e6973;border-color:#2e6973;color:#fff}
+.view-tools button:hover:not([aria-pressed=true]){background:#e8f1f1}
+.three-stage{background:linear-gradient(145deg,#e2eeee,#c6dcdf);border:1px solid #bad2d6;border-radius:11px}
+.three-hint{color:#5d737b}
+.three-hint strong{color:#985027}
+.three-hint,.zoom-row,.radio-swap .photo-credit,small#storage-status{font-size:12px}
+.diagram-scroll{border-radius:11px;background:#e9f1f1}
+.connector-svg{background:#e9f1f1}
+.orientation-label{color:#59717a}
+.diagram-caption{font-size:12px;color:#526970;margin-top:20px}
+.instruction{padding-top:23px}
+.instruction h3{font-size:24px}
+.instruction p{max-width:70ch}
+.instruction-note{background:#fff2e8;color:#7e4a25}
+.splice{background:#edf4f3;border:0}
+.splice h3{font-size:23px}
+.camera-menu{border-color:#c5d9da}
+
+.finish{border:0;border-radius:17px;box-shadow:0 14px 36px #0001;padding:35px}
+.finish h2{font-size:39px}
+.finish h3{font-size:26px}
+.plug-route{background:#e5f0ef;color:#205963}
+.reference-table{margin-top:24px}
+.reference-table details{border:1px solid var(--line);border-radius:11px}
+.reference-table summary{color:#194852}
+th{background:#e5efef}
+tr:hover td{background:#f4f8f8}
+footer{margin-top:28px;padding:10px 0 25px;color:#61787f}
+footer a{font-weight:600}
+dialog{border-radius:15px;box-shadow:0 24px 70px #0003}
+.dialog-head h2{font-size:29px}
+
+@media(max-width:1100px){
+  .workspace{grid-template-columns:210px minmax(0,1fr)}
+  .work{padding:24px 20px}
+  .route{font-size:14px}
+  .connector-title h3{font-size:22px}
+}
+@media(max-width:760px){
+  .header{padding:22px 18px 20px}
+  .brand{gap:12px}
+  .brand>svg{width:43px;height:43px;padding:7px;border-radius:11px}
+  h1{font-size:30px}
+  .brand p{font-size:11px}
+  .header-button{margin-left:55px}
+  main{padding:22px 14px}
+  .intro strong{font-size:33px}
+  .intro p{font-size:14px}
+  .project-status{display:block;position:relative;padding-left:34px;font-size:12px}
+  .project-status:before{position:absolute;left:15px;top:18px}
+  .radio-swap{padding:17px 14px}
+  .radio-swap h2{font-size:22px}
+  .radio-swap .front-photos{gap:7px;grid-template-columns:minmax(0,1fr) 19px minmax(0,1fr)}
+  .radio-swap img{height:150px;object-fit:cover}
+  .radio-swap figcaption{font-size:12px}
+  .swap-arrow{width:19px;margin-top:63px;font-size:22px}
+  .categories{gap:2px;margin-bottom:16px}
+  .categories button{font-size:12px;padding:7px 11px}
+  .wire-list{padding:16px 12px;border-bottom:0}
+  .wire-list h2{font-size:22px}
+  .wire-list>p{color:#b4cdd0}
+  .wire-button{min-height:58px}
+  .work{padding:22px 15px}
+  .connection-heading h2{font-size:32px}
+  .route{margin:16px 0 23px}
+  .connector-title h3{font-size:23px}
+  .three-stage{height:190px}
+  .three-hint{font-size:11px}
+  .finish{padding:23px 18px}
+  .finish h2{font-size:31px}
+}
+@media(max-width:390px){
+  .radio-swap img{height:125px}
+  .swap-arrow{margin-top:51px}
+  .mode-tools button{padding:5px 8px}
+}
+@media print{
+  body{background:#fff}
+  .reference-table details{border:0}
+}
