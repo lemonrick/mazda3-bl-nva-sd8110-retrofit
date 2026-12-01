@@ -4,7 +4,6 @@ import { createServer } from 'node:http';
 import { readFile, mkdir } from 'node:fs/promises';
 import { resolve, extname, join } from 'node:path';
 import { chromium } from 'playwright-core';
-import { createHash } from 'node:crypto';
 
 const root = resolve(import.meta.dirname, '..');
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png' };
@@ -29,7 +28,7 @@ test.after(async () => {
   await new Promise(ok => server?.close(ok));
 });
 
-test('desktop 2D default, optional 3D models, views, and legacy page work offline', async () => {
+test('desktop 2D default, optional 3D models and views work offline', async () => {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   const errors = [], external = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -69,13 +68,8 @@ test('desktop 2D default, optional 3D models, views, and legacy page work offlin
   assert.equal(await page.locator('#target-area .connector-svg').count(), 1);
   await page.locator('[data-category="speed"]').click();
   assert.equal(await page.locator('#target-area [data-pin="sense:8"]').count(), 1);
-  const legacy = await browser.newPage();
-  await legacy.goto(url + '/index-legacy.html');
-  assert.equal(await legacy.locator('.three-stage').count(), 0);
-  assert.equal(await legacy.locator('.connector-svg').count(), 2);
   assert.deepEqual(errors, []);
   assert.deepEqual(external, []);
-  await legacy.close();
   await page.close();
 });
 
@@ -186,15 +180,7 @@ test('reference photos, source dialog, finish panel, and local fonts load', asyn
   await page.close();
 });
 
-test('bundled library and legacy backup are present', async () => {
-  const [bundle, original, current] = await Promise.all([
-    readFile(join(root, 'assets/three-viewer.js')),
-    readFile(join(root, 'index-legacy.html')),
-    readFile(join(root, 'index.html'))
-  ]);
+test('bundled 3D library is present', async () => {
+  const bundle = await readFile(join(root, 'assets/three-viewer.js'));
   assert.ok(bundle.length > 300_000);
-  assert.equal(createHash('sha256').update(original).digest('hex'), '7262eac548118127fbed127c3b0228c6ee38c76ed8775db5a0a9386299aedeee');
-  assert.match(original.toString(), /function connectorSVG/);
-  assert.ok(!original.includes('three-viewer.js'));
-  assert.ok(current.includes('index-legacy.html'));
 });

@@ -20,4 +20,4 @@ This page is a field reference for someone checking a Mazda 3 BL to NVA-SD8110 a
 - **Truth:** 3D geometry is schematic. Contact numbering and wiring descriptions come from the existing diagram and installation notes, not inferred dimensions.
 - **Accessibility:** visible focus, readable contrast, full keyboard access through the wire list and 2D map, responsive layouts, and reduced-motion support.
 
-The old page is preserved byte-for-byte as `index-legacy.html`. The current page uses local CSS, fonts, and a bundled Three.js module; no runtime CDN is required.
+The current page uses local CSS, fonts, and a bundled Three.js module; no runtime CDN is required.
