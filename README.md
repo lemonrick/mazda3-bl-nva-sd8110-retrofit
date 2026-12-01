@@ -1,8 +1,8 @@
-# NVA-SD8110 in a Mazda 3 BL
+# Mazda 3 BL radio retrofit: Sanyo/TomTom NVA-SD8110
 
-An interactive wiring reference for retrofitting a Sanyo/TomTom **NVA-SD8110** OEM navigation head unit into a **Mazda 3 BL without Bose**.
+**Fitting a factory Sanyo/TomTom navigation unit to a Mazda 3 BL without Bose?** Use the interactive pin maps to trace each connection from the Mazda plug to the head unit. Check power, speakers, steering-wheel controls, the reversing camera, and the vehicle-speed signal before wiring your adapter.
 
-**GitHub Pages:** [https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/)
+**[Open the interactive wiring diagram](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/)**
 
 ## What was installed
 
@@ -24,8 +24,6 @@ The NVA-SD8110 GPS port on this unit was identified as **Hirose GT5**, with a vi
 - A static page that runs from `index.html` or on GitHub Pages. The built Three.js code is stored locally in `assets/`; visitors do not need a CDN.
 
 The 3D connector shapes are **schematic**, based on the existing pin diagrams. They are not measured CAD models of the plastic connectors. Use the 2D map and the source diagram to verify physical orientation and pin numbers before wiring.
-
-The pre-3D version is preserved as [index-legacy.html](index-legacy.html).
 
 ## Using the diagram
 
@@ -119,7 +117,7 @@ The [interactive diagram](index.html) is the primary visual. The page shows [ori
 
 ## GitHub Pages
 
-The published folder is self-contained: `index.html`, `index-legacy.html`, `assets/base.css`, `assets/site.css`, `assets/three-viewer.js`, the locally hosted fonts in `assets/fonts/`, and the images in `images/`. It needs no backend or runtime package installation. The Three.js module is bundled into `assets/three-viewer.js` and committed to the repository, so the page has no external library request. To rebuild after changing the 3D source, run `npm ci` and `npm run build`; run `npm test` for browser checks (the tests use Google Chrome in WSL). The GitHub Pages address for `mazda3-bl-nva-sd8110-retrofit` is linked above. Check the image redistribution permissions before publishing the copied images.
+The published folder is self-contained: `index.html`, `assets/base.css`, `assets/site.css`, `assets/three-viewer.js`, the locally hosted fonts in `assets/fonts/`, and the images in `images/`. It needs no backend or runtime package installation. The Three.js module is bundled into `assets/three-viewer.js` and committed to the repository, so the page has no external library request. To rebuild after changing the 3D source, run `npm ci` and `npm run build`; run `npm test` for browser checks (the tests use Google Chrome in WSL). The GitHub Pages address for `mazda3-bl-nva-sd8110-retrofit` is linked above. Check the image redistribution permissions before publishing the copied images.
 
 ## Sources and attribution
 
