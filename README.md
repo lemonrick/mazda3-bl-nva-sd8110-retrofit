@@ -2,7 +2,7 @@
 
 **Replacing a factory Mazda 3 BL radio with a Sanyo/TomTom NVA-SD8110 OEM navigation unit (non-Bose)?** This open technical reference documents the verified wiring diagram, connector pinouts, 2D/3D interactive schematics, reverse camera wiring and hidden menu activation, Hirose GT5 GPS antenna adapter, steering wheel controls, vehicle speed signal (VSS), and known limitations from a real Mazda 3 BL retrofit.
 
-![Mazda 3 BL NVA-SD8110 Pinout and Wiring Diagram](assets/og-preview.png)
+![Mazda 3 BL NVA-SD8110 Pinout and Wiring Diagram](docs/assets/og-preview.png)
 
 ## Live Technical Reference (GitHub Pages)
 
@@ -20,7 +20,7 @@ The test vehicle is a **European Mazda 3 BL without Bose** that originally had a
 
 In this car, **FM radio and 4-channel audio, the CVBS reversing camera with automatic reverse switching, left steering wheel volume/station/mode buttons, GPS navigation (with TomTom SD card), and the vehicle speed input (VSS) work**. The steering wheel **MUTE** button did not respond; whether this NVA-SD8110 supports MUTE on a Mazda 3 BL is unknown. The reversing camera was enabled through the head unit's hidden menu. An aftermarket GPS antenna from the former Android unit is connected via an SMA-to-Hirose GT5 adapter; GPS position still occasionally jumps on the map even with VSS connected. These observations come from one car and one head unit and do not guarantee compatibility across Bose trims, other model years, or regional variants such as **NVA-SD8110EU**.
 
-The locally saved [original-style radio](images/mazda3-bl-original-radio-reddit.jpg), [Sanyo/TomTom front](images/mazda3-bl-nva-sd8110-reddit.webp), and [navigation unit rear ports](images/sanyo-tomtom-rear-ports-reddit.jpg) are example images linked in [u/keszocaj's Mazda 3 BL post on Reddit](https://www.reddit.com/r/mazda3/comments/1qc3gqb/replacing_mazda_3_bl_oem_radio_with_sanyo_tomtom/). A separate [OEM radio rear photo](images/mazda3-bl-oem-rear-ebay.webp) comes from [this eBay listing](https://www.ebay.com/itm/183302325692), which identifies that example as **BBM466ARXB** (different from this project's **BDA666ARXB**), so it is used only for visual layout comparison. None of these photographs establishes pin assignments.
+The locally saved [original-style radio](docs/images/mazda3-bl-original-radio-reddit.jpg), [Sanyo/TomTom front](docs/images/mazda3-bl-nva-sd8110-reddit.webp), and [navigation unit rear ports](docs/images/sanyo-tomtom-rear-ports-reddit.jpg) are example images linked in [u/keszocaj's Mazda 3 BL post on Reddit](https://www.reddit.com/r/mazda3/comments/1qc3gqb/replacing_mazda_3_bl_oem_radio_with_sanyo_tomtom/). A separate [OEM radio rear photo](docs/images/mazda3-bl-oem-rear-ebay.webp) comes from [this eBay listing](https://www.ebay.com/itm/183302325692), which identifies that example as **BBM466ARXB** (different from this project's **BDA666ARXB**), so it is used only for visual layout comparison. None of these photographs establishes pin assignments.
 
 ## Key Features
 
@@ -100,13 +100,13 @@ The NVA-SD8110 has a **3.5 mm AUX input on the front panel**. The legacy Mazda 3
 
 ## Architecture, Build & GitHub Pages
 
-All static pages (`index.html`, `pinout/`, `reverse-camera/`, `gps-antenna/`, `retrofit-guide/`), `sitemap.xml`, `robots.txt`, `llms.txt`, `.nojekyll`, and browser bundles (`assets/app.js`, `assets/three-viewer.js`) are generated from `src/wiring-data.js` and `src/connector-svg.js` and committed so GitHub Pages serves the site with zero backend and zero external runtime requests.
+All published static files live under `docs/` (`docs/index.html`, `docs/pinout/`, `docs/reverse-camera/`, `docs/gps-antenna/`, `docs/retrofit-guide/`, `docs/assets/`, `docs/images/`, `docs/sitemap.xml`, `docs/robots.txt`, `docs/llms.txt`, and `docs/.nojekyll`). They are generated from `src/wiring-data.js`, `src/connector-svg.js`, `src/app.js`, and `src/three-viewer.js` and committed so GitHub Pages publishes directly from the `/docs` folder on `main` with zero backend and zero external runtime requests.
 
 ```bash
 npm ci
-npm run build      # bundles 3D viewer + progressive app.js + generates all static HTML, sitemap, robots.txt, llms.txt
-npm run build:og   # regenerates assets/og-preview.png (1200x630)
-npm test           # runs Playwright interactive, mobile, 3D, no-JS, and SEO regression tests
+npm run build      # bundles 3D viewer + progressive app.js + generates all static HTML, sitemap, robots.txt, llms.txt into docs/
+npm run build:og   # regenerates docs/assets/og-preview.png (1200x630)
+npm test           # runs Playwright interactive, mobile, 3D, no-JS, and SEO regression tests against docs/
 ```
 
 ## Sources and Attribution
@@ -121,6 +121,6 @@ npm test           # runs Playwright interactive, mobile, 3D, no-JS, and SEO reg
 
 ## License
 
-Original source code, build scripts, schematic SVG/3D connector visualisations, and original technical documentation are licensed under the [MIT License](LICENSE). Locally hosted font files under `assets/fonts/` remain under their respective SIL Open Font Licenses, and external reference images under `images/` remain attributed to their original public sources above.
+Original source code, build scripts, schematic SVG/3D connector visualisations, and original technical documentation are licensed under the [MIT License](LICENSE). Locally hosted font files under `docs/assets/fonts/` remain under their respective SIL Open Font Licenses, and external reference images under `docs/images/` remain attributed to their original public sources above.
 
 The diagrams and adapted explanatory text were developed with AI assistance from these references and the owner's installation notes. Always verify against your actual vehicle before reuse.

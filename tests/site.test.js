@@ -7,6 +7,7 @@ import { resolve, extname, join } from 'node:path';
 import { chromium } from 'playwright-core';
 
 const root = resolve(import.meta.dirname, '..');
+const docsRoot = resolve(root, 'docs');
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
 let server, browser, url;
 
@@ -22,8 +23,8 @@ function resolveChromePath() {
 test.before(async () => {
   server = createServer(async (req, res) => {
     const path = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    const file = resolve(root, '.' + path, path.endsWith('/') ? 'index.html' : '');
-    if (!file.startsWith(root + '/')) { res.writeHead(403).end(); return; }
+    const file = resolve(docsRoot, '.' + path, path.endsWith('/') ? 'index.html' : '');
+    if (!file.startsWith(docsRoot + '/')) { res.writeHead(403).end(); return; }
     try {
       const body = await readFile(file);
       res.writeHead(200, { 'Content-Type': mime[extname(file)] || 'application/octet-stream' }).end(body);
@@ -192,6 +193,6 @@ test('reference photos, source dialog, finish panel, and local fonts load', asyn
 });
 
 test('bundled 3D library is present', async () => {
-  const bundle = await readFile(join(root, 'assets/three-viewer.js'));
+  const bundle = await readFile(join(docsRoot, 'assets/three-viewer.js'));
   assert.ok(bundle.length > 300_000);
 });

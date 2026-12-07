@@ -12,6 +12,7 @@ import { chromium } from 'playwright-core';
 import { connectorSVG } from '../src/connector-svg.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const DOCS_DIR = join(ROOT, 'docs');
 
 function resolveChrome() {
   const candidates = [
@@ -23,7 +24,7 @@ function resolveChrome() {
 }
 
 async function fontDataUri(rel) {
-  const buf = await readFile(join(ROOT, rel));
+  const buf = await readFile(join(DOCS_DIR, rel));
   return `data:font/woff2;base64,${buf.toString('base64')}`;
 }
 
@@ -142,9 +143,9 @@ async function main() {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   await page.setContent(html, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
-  await page.screenshot({ path: join(ROOT, 'assets/og-preview.png'), type: 'png' });
+  await page.screenshot({ path: join(DOCS_DIR, 'assets/og-preview.png'), type: 'png' });
   await browser.close();
-  console.log('Generated assets/og-preview.png (1200x630)');
+  console.log('Generated docs/assets/og-preview.png (1200x630)');
 }
 
 main();

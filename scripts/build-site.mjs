@@ -34,6 +34,7 @@ import {
 } from '../src/connector-svg.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const DOCS_DIR = join(ROOT, 'docs');
 const FAVICON =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='3' y='8' width='34' height='24' rx='5' fill='%23142d36'/%3E%3Cpath d='M10 16h6m8 0h6M10 24h6m8 0h6' stroke='%23eaa16f' stroke-width='3'/%3E%3C/svg%3E";
 const BRAND_SVG =
@@ -291,7 +292,7 @@ function buildHomePage() {
 ${renderHeader(page, { showSourceButton: true })}
   <main>
     <div class="intro"><p><strong>One connection. Two ends.</strong> Select a Mazda 3 BL to NVA-SD8110 wire below, rotate the 2D or 3D schematic connectors to match how you hold them, or read the complete static pinout tables and retrofit guides without JavaScript.</p></div>
-    <div class="project-status"><strong>Verified on 2010 Mazda 3 BL (non-Bose, replacing BDA666ARXB):</strong> FM radio &amp; audio, CVBS reversing camera, left steering wheel volume/station/mode buttons, GPS navigation (Hirose GT5), and vehicle speed input (VSS) work using a removable donor harness.</div>
+    <div class="project-status"><strong>Verified on Mazda 3 BL (non-Bose, replacing BDA666ARXB):</strong> FM radio &amp; audio, CVBS reversing camera, left steering wheel volume/station/mode buttons, GPS navigation (Hirose GT5), and vehicle speed input (VSS) work using a removable donor harness.</div>
     <section class="radio-swap" aria-labelledby="radio-swap-title">
       <h2 id="radio-swap-title">Original Mazda 3 BL radio → Sanyo/TomTom NVA-SD8110 navigation</h2>
       <div class="radio-photo-pair front-photos">
@@ -365,7 +366,7 @@ ${renderHeader(page, { showSourceButton: true })}
     <section class="guide-hub" aria-labelledby="guides-heading">
       <div class="guide-hub-head">
         <h2 id="guides-heading">Detailed NVA-SD8110 technical guides</h2>
-        <p>Static, printable reference pages derived from the same verified wiring dataset and real-world 2010 Mazda 3 BL (non-Bose) installation notes.</p>
+        <p>Static, printable reference pages derived from the same verified wiring dataset and real-world Mazda 3 BL (non-Bose) installation notes.</p>
       </div>
       <div class="guide-grid">
         ${guideCardsHtml}
@@ -868,7 +869,7 @@ ${pinLines}
 }
 
 async function writeText(relPath, content) {
-  const full = join(ROOT, relPath);
+  const full = join(DOCS_DIR, relPath);
   await mkdir(dirname(full), { recursive: true });
   await writeFile(full, content, 'utf8');
 }
@@ -883,7 +884,7 @@ async function main() {
   await writeText('robots.txt', buildRobotsTxt());
   await writeText('llms.txt', buildLlmsTxt());
   await writeText('.nojekyll', '');
-  console.log('Generated 5 HTML pages, sitemap.xml, robots.txt, llms.txt, and .nojekyll.');
+  console.log('Generated 5 HTML pages, sitemap.xml, robots.txt, llms.txt, and .nojekyll into docs/.');
 }
 
 main();

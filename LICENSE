@@ -24,8 +24,8 @@ SOFTWARE.
 
 Scope note: This MIT license applies to the original source code, build scripts,
 schematic SVG/3D connector visualisations, and original technical text in this
-repository. Locally hosted font files under `assets/fonts/` remain subject to
+repository. Locally hosted font files under `docs/assets/fonts/` remain subject to
 their respective SIL Open Font Licenses (`BARLOW-LICENSE.txt`, `IBM-PLEX-LICENSE.txt`).
 External third-party reference photographs and the saved forum diagram under
-`images/` are included solely for non-commercial technical reference and remain
+`docs/images/` are included solely for non-commercial technical reference and remain
 attributed to their original public sources listed in `README.md`.

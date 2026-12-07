@@ -8,6 +8,7 @@ import { chromium } from 'playwright-core';
 import { PAGES, SITE } from '../src/wiring-data.js';
 
 const root = resolve(import.meta.dirname, '..');
+const docsRoot = resolve(root, 'docs');
 const mime = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -35,8 +36,8 @@ let server, browser, url;
 test.before(async () => {
   server = createServer(async (req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname);
-    const file = resolve(root, '.' + pathname, pathname.endsWith('/') ? 'index.html' : '');
-    if (!file.startsWith(root + '/')) {
+    const file = resolve(docsRoot, '.' + pathname, pathname.endsWith('/') ? 'index.html' : '');
+    if (!file.startsWith(docsRoot + '/')) {
       res.writeHead(403).end();
       return;
     }
@@ -63,24 +64,24 @@ test.after(async () => {
 });
 
 test('sitemap.xml, robots.txt, llms.txt, .nojekyll, and 1200x630 OG PNG are valid', async () => {
-  assert.ok(existsSync(join(root, '.nojekyll')), '.nojekyll should exist for GitHub Pages');
+  assert.ok(existsSync(join(docsRoot, '.nojekyll')), 'docs/.nojekyll should exist for GitHub Pages');
 
-  const sitemap = await readFile(join(root, 'sitemap.xml'), 'utf8');
+  const sitemap = await readFile(join(docsRoot, 'sitemap.xml'), 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   const expectedLocs = PAGES.map(p => `${SITE.baseUrl}${p.path}`);
   assert.deepEqual(locs, expectedLocs);
 
-  const robots = await readFile(join(root, 'robots.txt'), 'utf8');
+  const robots = await readFile(join(docsRoot, 'robots.txt'), 'utf8');
   assert.match(robots, /User-agent:\s*\*/);
   assert.match(robots, /Allow:\s*\//);
   assert.ok(robots.includes(`Sitemap: ${SITE.baseUrl}/sitemap.xml`));
 
-  const llms = await readFile(join(root, 'llms.txt'), 'utf8');
+  const llms = await readFile(join(docsRoot, 'llms.txt'), 'utf8');
   for (const expected of expectedLocs) {
     assert.ok(llms.includes(expected), `llms.txt should reference ${expected}`);
   }
 
-  const ogBuf = await readFile(join(root, SITE.ogImagePath));
+  const ogBuf = await readFile(join(docsRoot, SITE.ogImagePath));
   assert.equal(ogBuf.subarray(0, 8).toString('hex'), '89504e470d0a1a0a', 'OG image must be a valid PNG');
   const width = ogBuf.readUInt32BE(16);
   const height = ogBuf.readUInt32BE(20);
@@ -340,7 +341,7 @@ test('opening index.html directly via file:// loads local fonts and interactive 
   page.on('pageerror', err => pageErrors.push(err.message));
   page.on('requestfailed', req => failedReqs.push(`${req.url()} (${req.failure()?.errorText})`));
 
-  await page.goto(`file://${join(root, 'index.html')}`, { waitUntil: 'load' });
+  await page.goto(`file://${join(docsRoot, 'index.html')}`, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
 
   assert.equal(await page.evaluate(() => document.fonts.check('700 24px "Barlow Condensed"')), true);
