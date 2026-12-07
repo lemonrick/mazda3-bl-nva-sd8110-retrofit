@@ -1,0 +1,49 @@
+# Mazda 3 BL Sanyo/TomTom NVA-SD8110 Pinout, Wiring Diagram & Retrofit Guide
+
+> Independent, field-tested technical wiring reference for retrofitting a factory Sanyo/TomTom NVA-SD8110 OEM navigation unit into a Mazda 3 BL (non-Bose, 2010 model year, replacing factory radio BDA666ARXB) using removable donor adapters without cutting the vehicle harness.
+
+## Canonical Documentation Pages
+
+- [Wiring Diagram](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/): Verified Mazda 3 BL to Sanyo/TomTom NVA-SD8110 wiring diagram and pinout: Mazda 24-pin, POWER 20-pin, SENSE 8-pin, reverse camera, GPS GT5, and VSS.
+- [Connector Pinouts](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/pinout/): Complete NVA-SD8110 connector pinouts: Mazda 3 BL 24-pin (1A–1X), Sanyo POWER 20-pin, SENSE 8-pin, and AV IN 8-pin AUX with steering wheel and CAN notes.
+- [Reverse Camera](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/): Wire an aftermarket CVBS reverse camera to a Sanyo/TomTom NVA-SD8110 in a Mazda 3 BL: SENSE pins 1, 5, 7, reverse trigger, and hidden menu activation.
+- [GPS & Speed (VSS)](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/): Field-tested NVA-SD8110 GPS antenna guide for Mazda 3 BL: Hirose GT5 port, SMA-to-GT5 adapter, satellite readings, Mazda pin 9 to SENSE 8 VSS, and EPT.
+- [Retrofit Guide & FAQ](https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/retrofit-guide/): Real-world Mazda 3 BL BDA666ARXB to Sanyo/TomTom NVA-SD8110 retrofit guide: uncut donor harness, compatibility, steering controls, AUX, and troubleshooting.
+
+## Verified Scope vs. Known Limits
+
+- Tested vehicle: one 2010 European Mazda 3 BL without Bose (original radio BDA666ARXB). Other model years, Bose-amplified trims, and regional variants (such as NVA-SD8110EU) require independent pin verification.
+- Verified working: FM radio and 4-channel audio, CVBS reversing camera with automatic Reverse switching (enabled via hidden menu), left steering wheel volume/station/mode controls, Hirose GT5 GPS satellite reception via SMA-to-GT5 adapter, TomTom SD card navigation, and vehicle speed signal (Mazda pin 9 -> SENSE pin 8).
+- Known issues and untested items: steering wheel MUTE button does not respond; upper-right dash display stops showing radio stations (Mazda CAN pins 15 and 17 unconnected); occasional GPS position jumps remain under investigation; rear 8-pin AV IN centre-console AUX plan (pins 5, 1, 6) is diagram-derived and untested (front panel has a 3.5 mm AUX jack).
+
+## Complete 18-Connection Wiring Summary
+
+- Camera video: RCA · centre contact -> SENSE · pin 1 (Verified working (CVBS))
+- Video shield: RCA · outer shell -> SENSE · pin 5 (Verified working (CVBS))
+- Switch on reverse: Separate wire beside RCA -> SENSE · pin 7 (Verified auto-switching in R)
+- Constant +12 V: Mazda · pin 2 (1B) -> POWER · pin 1 (Verified working)
+- Switched accessory power: Mazda · pin 18 (1R) -> POWER · pin 8 (Verified working)
+- Power ground: Mazda · pin 23 (1W) -> POWER · pin 11 (Verified working)
+- Illumination: Mazda · pin 5 (1E) -> POWER · pin 10 (Source-mapped & wired)
+- Front left +: Mazda · pin 1 (1A) -> POWER · pin 3 (Verified working)
+- Front left −: Mazda · pin 3 (1C) -> POWER · pin 4 (Verified working)
+- Front right +: Mazda · pin 4 (1D) -> POWER · pin 13 (Verified working)
+- Front right −: Mazda · pin 6 (1F) -> POWER · pin 14 (Verified working)
+- Rear left +: Mazda · pin 19 (1S) -> POWER · pin 5 (Verified working)
+- Rear left −: Mazda · pin 21 (1U) -> POWER · pin 6 (Verified working)
+- Rear right +: Mazda · pin 22 (1V) -> POWER · pin 15 (Verified working)
+- Rear right −: Mazda · pin 24 (1X) -> POWER · pin 16 (Verified working)
+- Steering 1: Mazda · pin 14 (1N) -> POWER · pin 19 (Verified (left vol/track/mode; MUTE unresponsive))
+- Steering 2: Mazda · pin 16 (1P) -> POWER · pin 18 (Verified (left vol/track/mode; MUTE unresponsive))
+- Vehicle speed signal: Mazda · pin 9 (1I) -> SENSE · pin 8 (Verified working (live speed readout))
+
+## Key Corrections & Activation Sequence
+
+- Mazda pin 24 (service code 1X) is rear-right speaker negative -> POWER pin 16 (corrects a misprint in the saved MazdaSpeed source diagram).
+- Mazda pin 13 (1M) is unused on this Mazda 3 BL; feed reverse trigger from the rear reverse-light circuit to SENSE pin 7.
+- Reverse camera hidden service menu activation (confirmed working): open map -> press physical Source -> select AUX -> tap on-screen AUX label -> hold physical MUTE and quickly press music-note, +, -.
+- GPS port on rear of NVA-SD8110: Hirose GT5 with visible centre pin.
+
+## Repository
+
+- Source code and full attribution: https://github.com/lemonrick/mazda3-bl-nva-sd8110-retrofit

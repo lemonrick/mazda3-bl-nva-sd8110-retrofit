@@ -1,0 +1,10 @@
+# Project-level robots.txt for https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/
+# Note for GitHub Pages project sites:
+# Search engines evaluate domain-level rules from the root host (https://lemonrick.github.io/robots.txt),
+# not from a project subdirectory. Submit the absolute sitemap URL directly in
+# Google Search Console and Bing Webmaster Tools.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/sitemap.xml

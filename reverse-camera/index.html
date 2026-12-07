@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142d36">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="Wire an aftermarket CVBS reverse camera to a Sanyo/TomTom NVA-SD8110 in a Mazda 3 BL: SENSE pins 1, 5, 7, reverse trigger, and hidden menu activation.">
+  <link rel="canonical" href="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mazda 3 BL NVA-SD8110 Wiring &amp; Retrofit Guide">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="NVA-SD8110 Reverse Camera Wiring &amp; Hidden Menu Setup | Mazda 3 BL">
+  <meta property="og:description" content="Wire an aftermarket CVBS reverse camera to a Sanyo/TomTom NVA-SD8110 in a Mazda 3 BL: SENSE pins 1, 5, 7, reverse trigger, and hidden menu activation.">
+  <meta property="og:url" content="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/">
+  <meta property="og:image" content="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mazda 3 BL 24-pin to Sanyo/TomTom NVA-SD8110 POWER 20-pin and SENSE 8-pin schematic connector pinout diagram">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NVA-SD8110 Reverse Camera Wiring &amp; Hidden Menu Setup | Mazda 3 BL">
+  <meta name="twitter:description" content="Wire an aftermarket CVBS reverse camera to a Sanyo/TomTom NVA-SD8110 in a Mazda 3 BL: SENSE pins 1, 5, 7, reverse trigger, and hidden menu activation.">
+  <meta name="twitter:image" content="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png">
+  <meta name="twitter:image:alt" content="Mazda 3 BL 24-pin to Sanyo/TomTom NVA-SD8110 POWER 20-pin and SENSE 8-pin schematic connector pinout diagram">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='3' y='8' width='34' height='24' rx='5' fill='%23142d36'/%3E%3Cpath d='M10 16h6m8 0h6M10 24h6m8 0h6' stroke='%23eaa16f' stroke-width='3'/%3E%3C/svg%3E">
+  <title>NVA-SD8110 Reverse Camera Wiring &amp; Hidden Menu Setup | Mazda 3 BL</title>
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/#webpage","url":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/","name":"NVA-SD8110 Reverse Camera Wiring & Hidden Menu Setup | Mazda 3 BL","description":"Wire an aftermarket CVBS reverse camera to a Sanyo/TomTom NVA-SD8110 in a Mazda 3 BL: SENSE pins 1, 5, 7, reverse trigger, and hidden menu activation.","inLanguage":"en","dateModified":"2026-12-07","isPartOf":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#website"},"primaryImageOfPage":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#primaryimage"},"breadcrumb":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/#breadcrumb"}},{"@type":"TechArticle","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/#article","headline":"NVA-SD8110 Reverse Camera Wiring & Hidden Menu Activation","description":"Wire an aftermarket CVBS reverse camera to a Sanyo/TomTom NVA-SD8110 in a Mazda 3 BL: SENSE pins 1, 5, 7, reverse trigger, and hidden menu activation.","url":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/","inLanguage":"en","dateModified":"2026-12-07","mainEntityOfPage":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/#webpage"},"image":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#primaryimage"},"proficiencyLevel":"Intermediate","about":[{"@type":"Thing","name":"Mazda 3 BL (2009–2013) factory audio harness"},{"@type":"Thing","name":"Sanyo / TomTom NVA-SD8110 OEM navigation unit"}]},{"@type":"BreadcrumbList","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Wiring Diagram","item":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/"},{"@type":"ListItem","position":2,"name":"Reverse Camera","item":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/reverse-camera/"}]},{"@type":"ImageObject","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#primaryimage","url":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png","contentUrl":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png","width":1200,"height":630,"caption":"Mazda 3 BL 24-pin to Sanyo/TomTom NVA-SD8110 POWER 20-pin and SENSE 8-pin schematic connector pinout diagram"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to main content</a>
+  <header class="header">
+    <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="4" y="8" width="28" height="20" rx="4"/><path d="M12 3v5m12-5v5M12 28v5m12-5v5M10 15h4m8 0h4M10 21h4m8 0h4"/></svg><div><h1>NVA-SD8110 Reverse Camera Wiring &amp; Hidden Menu Activation</h1><p>SENSE pins 1, 5, and 7, CVBS RCA pigtail wiring, reverse trigger, and service menu steps</p></div></div>
+    <a class="header-button header-link" href="../">Open interactive diagram</a>
+  </header>
+  <nav class="site-nav" aria-label="Site sections"><div class="site-nav-inner"><a href="../">Wiring Diagram</a><a href="../pinout/">Connector Pinouts</a><a href="../reverse-camera/" aria-current="page">Reverse Camera</a><a href="../gps-antenna/">GPS &amp; Speed (VSS)</a><a href="../retrofit-guide/">Retrofit Guide &amp; FAQ</a></div></nav>
+  <main id="content" class="doc-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../">Wiring Diagram</a></li><li aria-current="page">Reverse Camera</li></ol></nav>
+    <div class="doc-lead">
+      <p>Verified wiring and activation instructions for installing an aftermarket <strong>CVBS reversing camera</strong> on a <strong>Sanyo / TomTom NVA-SD8110</strong> navigation head unit in a <strong>Mazda 3 BL</strong>. Both automatic reverse-gear switching and live CVBS video were confirmed working in this build.</p>
+    </div>
+
+    <section class="doc-card" id="camera-pinout" aria-labelledby="cam-pinout-heading">
+      <h2 id="cam-pinout-heading">NVA-SD8110 SENSE connector camera pinout (pins 1, 5, and 7)</h2>
+      <p>On this retrofit, the aftermarket camera is powered at the rear of the car from the reverse-light circuit, so only three pins on the head unit's <strong>8-pin SENSE</strong> connector are used for the camera:</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Verified reverse camera connections on the NVA-SD8110 SENSE 8-pin plug</caption>
+          <thead><tr><th scope="col">Signal</th><th scope="col">Camera cable / Pigtail</th><th scope="col">NVA-SD8110 pin</th><th scope="col">Observed status</th></tr></thead>
+          <tbody>
+          <tr><td><strong><a href="../?wire=video">Camera video</a></strong></td><td>RCA · centre contact</td><td>SENSE · pin 1</td><td>Verified working (CVBS)</td></tr>
+          <tr><td><strong><a href="../?wire=video-ground">Video shield</a></strong></td><td>RCA · outer shell</td><td>SENSE · pin 5</td><td>Verified working (CVBS)</td></tr>
+          <tr><td><strong><a href="../?wire=reverse">Switch on reverse</a></strong></td><td>Separate wire beside RCA</td><td>SENSE · pin 7</td><td>Verified auto-switching in R</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="doc-schematic-grid">
+        <figure class="doc-schematic"><svg class="static-schematic-svg" viewBox="0 0 600 220" role="img" aria-label="Yellow female RCA pigtail with red video wire and black shield wire"><rect x="38" y="61" width="118" height="95" rx="16" fill="#e8c741" stroke="#8e7423" stroke-width="2"/><text x="97" y="115" text-anchor="middle" fill="#263f52" font-size="17">Female RCA</text><path d="M156 89h90" stroke="#b83735" stroke-width="8"/><path d="M156 132h90" stroke="#26333e" stroke-width="8"/><rect x="248" y="66" width="310" height="42" rx="7" fill="#e7f1fa"/><rect x="248" y="111" width="310" height="42" rx="7" fill="#f4f7fa"/><text x="261" y="93" fill="#263f52" font-size="17">Red video → SENSE 1</text><text x="261" y="138" fill="#263f52" font-size="17">Black shield → SENSE 5</text><text x="300" y="194" text-anchor="middle" fill="#52677b" font-size="14">Wiring used in this installation</text></svg><figcaption>Yellow female RCA pigtail used at the head unit in this installation (red wire = CVBS video to SENSE 1, black wire = shield to SENSE 5). Always test continuity on your own pigtail.</figcaption></figure>
+        <figure class="doc-schematic"><svg class="static-schematic-svg" viewBox="0 0 600 280" role="img" aria-label="The male RCA carries video. A separate wire carries the reverse trigger to SENSE 7."><text x="25" y="32" font-size="18" fill="#263f52">Cable end at head unit</text><text x="25" y="54" font-size="14" fill="#52677b">Trigger is positive only in reverse</text><circle cx="78" cy="128" r="36" fill="#eed65c" stroke="#947924" stroke-width="2"/><circle cx="78" cy="128" r="8" fill="#536d80"/><text x="130" y="114" font-size="16" fill="#263f52">Male RCA carries video and plugs into the female RCA</text><path d="M70 176h250" fill="none" stroke="#b83735" stroke-width="5"/><text x="130" y="200" font-size="16" fill="#263f52">Separate reverse trigger beside the male RCA → SENSE 7</text><text x="25" y="250" fill="#52677b" font-size="14">This trigger does not connect to the RCA centre. Camera power stays at the rear.</text></svg><figcaption>Male RCA carries video only; the separate auxiliary wire beside the RCA carries switched +12 V from the reverse-light circuit to SENSE pin 7.</figcaption></figure>
+      </div>
+      <figure class="doc-schematic"><svg class="static-schematic-svg" viewBox="0 0 600 260" role="group" aria-label="SENSE · 8 pins, diagram view, rotation 0 degrees"><g transform="translate(300 130) rotate(0) scale(1 1) translate(-300 -130)"><rect class="connector-shell" x="90" y="55" width="420" height="160" rx="8"/><path class="connector-key" d="M250 55V31h100v24Z"/></g><g class="pin-group active interactive" role="button" tabindex="0" data-pin="sense:1" aria-label="SENSE pin 1: Camera video"><title>SENSE pin 1: Camera video</title><rect class="pin-cell" data-contact="sense-1" x="149" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="180" y="95">1</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 2: Original camera supply — unused here"><title>SENSE pin 2: Original camera supply — unused here</title><rect class="pin-cell" data-contact="sense-2" x="229" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="260" y="95">2</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 3: Original camera ground — unused here"><title>SENSE pin 3: Original camera ground — unused here</title><rect class="pin-cell" data-contact="sense-3" x="309" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="340" y="95">3</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 4: Parking brake — separate function"><title>SENSE pin 4: Parking brake — separate function</title><rect class="pin-cell" data-contact="sense-4" x="389" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="420" y="95">4</text></g><g class="pin-group  interactive" role="button" tabindex="0" data-pin="sense:5" aria-label="SENSE pin 5: Video shield"><title>SENSE pin 5: Video shield</title><rect class="pin-cell" data-contact="sense-5" x="149" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="180" y="163">5</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 6: Original camera ground — unused here"><title>SENSE pin 6: Original camera ground — unused here</title><rect class="pin-cell" data-contact="sense-6" x="229" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="260" y="163">6</text></g><g class="pin-group  interactive" role="button" tabindex="0" data-pin="sense:7" aria-label="SENSE pin 7: Switch on reverse"><title>SENSE pin 7: Switch on reverse</title><rect class="pin-cell" data-contact="sense-7" x="309" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="340" y="163">7</text></g><g class="pin-group  interactive" role="button" tabindex="0" data-pin="sense:8" aria-label="SENSE pin 8: Vehicle speed signal"><title>SENSE pin 8: Vehicle speed signal</title><rect class="pin-cell" data-contact="sense-8" x="389" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="420" y="163">8</text></g><text class="active-marker" x="300" y="243">Selected pin 1</text></svg><figcaption>SENSE 8-pin connector face (key up). Camera uses pins 1 (video), 5 (video ground/shield), and 7 (reverse trigger). Pins 2, 3, and 6 (original OEM camera power/ground) remain unused here. <a href="../?category=camera">Inspect interactively in 2D/3D</a>.</figcaption></figure>
+    </section>
+
+    <section class="doc-card" id="camera-wiring-details" aria-labelledby="cam-wiring-heading">
+      <h2 id="cam-wiring-heading">Wiring details, CVBS mode &amp; safety rules</h2>
+      <ul class="doc-list">
+        <li><strong>Rear camera power stays at the rear:</strong> the camera receives its 12 V supply from the rear reverse-light circuit, not from SENSE pin 2. Leave <code>SENSE pin 2</code>, <code>pin 3</code>, and <code>pin 6</code> unconnected and insulated.</li>
+        <li><strong>Do not use Mazda pin 13 for reverse trigger:</strong> Mazda 3 BL service documentation lists Mazda 24-pin contact <code>13 (1M)</code> as unused. Use the separate auxiliary trigger wire integrated alongside the camera's RCA video cable to feed switched positive from the reverse-light circuit to <code>SENSE pin 7</code>.</li>
+        <li><strong>Never apply 12 V to RCA video contacts:</strong> neither the centre pin (<code>SENSE 1</code>) nor the outer shield (<code>SENSE 5</code>) is a 12 V power lead.</li>
+        <li><strong>CVBS vs. AHD camera mode:</strong> this build uses a switchable AHD/CVBS camera operated in <strong>CVBS</strong> mode. On this specific camera, leaving the white mode loop intact keeps CVBS output active, though wire-loop meanings are not standardised across camera brands—verify your camera's datasheet.</li>
+        <li><strong>Identify your own RCA pigtail:</strong> in this installation, the yellow female RCA pigtail uses red for centre video and black for outer shield. Always verify tip/ring-to-wire continuity with a multimeter before soldering.</li>
+      </ul>
+    </section>
+
+    <section class="doc-card" id="hidden-menu" aria-labelledby="hidden-menu-heading">
+      <h2 id="hidden-menu-heading">How to enable the reverse camera in the NVA-SD8110 hidden menu</h2>
+      <p>Even with correct wiring on SENSE pins 1, 5, and 7, the NVA-SD8110 will not switch to the camera until the camera option is enabled in the unit's hidden service menu. The sequence below was <strong>confirmed working on this head unit</strong> and matches reports in the <a href="https://www.mazda-forum.info/threads/tomtom-navi-nva-sd8110.43993/page-18" target="_blank" rel="noopener noreferrer">Mazda Forum NVA-SD8110 thread</a>:</p>
+      <ol class="doc-steps">
+        <li>Park safely with the vehicle secured and ignition/accessory on, and open the <strong>navigation map</strong> screen.</li>
+        <li>Press the physical <strong>Source</strong> button on the head unit and switch to <strong>AUX</strong>.</li>
+        <li>Tap the on-screen <strong>AUX</strong> label.</li>
+        <li>Hold down the physical <strong>MUTE</strong> button and quickly press <strong>music-note → + → −</strong> in succession.</li>
+        <li>Inside the hidden menu, enable the <strong>reversing camera</strong> option and save/exit.</li>
+        <li>With the vehicle safely immobilised, select <strong>Reverse (R)</strong> and confirm the screen switches automatically to the live CVBS camera feed.</li>
+      </ol>
+    </section>
+
+    <section class="doc-card" id="camera-troubleshooting" aria-labelledby="cam-trouble-heading">
+      <h2 id="cam-trouble-heading">Reverse camera troubleshooting checklist</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Screen does not switch when selecting Reverse</h3>
+          <p>First verify the camera is enabled in the <a href="#hidden-menu">hidden service menu</a>. Then test <code>SENSE pin 7</code> with a multimeter: it must read switched +12 V only when Reverse is engaged and 0 V outside Reverse. Confirm you did not wire to unused Mazda pin 13.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Screen switches to black or distorted video in Reverse</h3>
+          <p>Check that your camera outputs <strong>CVBS</strong> (analog standard definition) rather than AHD, verify rear power and ground at the reverse lamp, and test continuity from the male RCA centre contact to <code>SENSE pin 1</code> and the outer shell to <code>SENSE pin 5</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next-links" aria-label="Related guides">
+      <a href="../pinout/#sense-8">← Full SENSE 8-Pin Pinout</a>
+      <a href="../gps-antenna/">Next: GPS Antenna (Hirose GT5) &amp; Speed Signal →</a>
+    </nav>
+    <footer>
+      <p>Independent Mazda 3 BL (non-Bose) NVA-SD8110 retrofit documentation. Source diagram: <a href="https://www.mazdaspeed.pl/forum/viewtopic.php?t=178801" target="_blank" rel="noopener noreferrer">MazdaSpeed forum discussion</a>. See <a href="../retrofit-guide/#sources-and-attribution">full sources and attribution</a> or the <a href="https://github.com/lemonrick/mazda3-bl-nva-sd8110-retrofit" target="_blank" rel="noopener noreferrer">GitHub repository</a>.</p>
+      <p class="footer-links"><a href="../">Wiring Diagram</a> · <a href="../pinout/">Pinouts</a> · <a href="../reverse-camera/">Reverse Camera</a> · <a href="../gps-antenna/">GPS &amp; VSS</a> · <a href="../retrofit-guide/">Retrofit Guide</a></p>
+    </footer>
+  </main>
+</body>
+</html>

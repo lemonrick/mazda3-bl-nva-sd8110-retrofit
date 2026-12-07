@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142d36">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="Field-tested NVA-SD8110 GPS antenna guide for Mazda 3 BL: Hirose GT5 port, SMA-to-GT5 adapter, satellite readings, Mazda pin 9 to SENSE 8 VSS, and EPT.">
+  <link rel="canonical" href="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mazda 3 BL NVA-SD8110 Wiring &amp; Retrofit Guide">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="NVA-SD8110 GPS Antenna (Hirose GT5) &amp; Speed Signal (VSS) | Mazda 3 BL">
+  <meta property="og:description" content="Field-tested NVA-SD8110 GPS antenna guide for Mazda 3 BL: Hirose GT5 port, SMA-to-GT5 adapter, satellite readings, Mazda pin 9 to SENSE 8 VSS, and EPT.">
+  <meta property="og:url" content="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/">
+  <meta property="og:image" content="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mazda 3 BL 24-pin to Sanyo/TomTom NVA-SD8110 POWER 20-pin and SENSE 8-pin schematic connector pinout diagram">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NVA-SD8110 GPS Antenna (Hirose GT5) &amp; Speed Signal (VSS) | Mazda 3 BL">
+  <meta name="twitter:description" content="Field-tested NVA-SD8110 GPS antenna guide for Mazda 3 BL: Hirose GT5 port, SMA-to-GT5 adapter, satellite readings, Mazda pin 9 to SENSE 8 VSS, and EPT.">
+  <meta name="twitter:image" content="https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png">
+  <meta name="twitter:image:alt" content="Mazda 3 BL 24-pin to Sanyo/TomTom NVA-SD8110 POWER 20-pin and SENSE 8-pin schematic connector pinout diagram">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='3' y='8' width='34' height='24' rx='5' fill='%23142d36'/%3E%3Cpath d='M10 16h6m8 0h6M10 24h6m8 0h6' stroke='%23eaa16f' stroke-width='3'/%3E%3C/svg%3E">
+  <title>NVA-SD8110 GPS Antenna (Hirose GT5) &amp; Speed Signal (VSS) | Mazda 3 BL</title>
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/#webpage","url":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/","name":"NVA-SD8110 GPS Antenna (Hirose GT5) & Speed Signal (VSS) | Mazda 3 BL","description":"Field-tested NVA-SD8110 GPS antenna guide for Mazda 3 BL: Hirose GT5 port, SMA-to-GT5 adapter, satellite readings, Mazda pin 9 to SENSE 8 VSS, and EPT.","inLanguage":"en","dateModified":"2026-12-07","isPartOf":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#website"},"primaryImageOfPage":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#primaryimage"},"breadcrumb":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/#breadcrumb"}},{"@type":"TechArticle","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/#article","headline":"NVA-SD8110 GPS Antenna (Hirose GT5) & Vehicle Speed Signal (VSS)","description":"Field-tested NVA-SD8110 GPS antenna guide for Mazda 3 BL: Hirose GT5 port, SMA-to-GT5 adapter, satellite readings, Mazda pin 9 to SENSE 8 VSS, and EPT.","url":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/","inLanguage":"en","dateModified":"2026-12-07","mainEntityOfPage":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/#webpage"},"image":{"@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#primaryimage"},"proficiencyLevel":"Intermediate","about":[{"@type":"Thing","name":"Mazda 3 BL (2009–2013) factory audio harness"},{"@type":"Thing","name":"Sanyo / TomTom NVA-SD8110 OEM navigation unit"}]},{"@type":"BreadcrumbList","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Wiring Diagram","item":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/"},{"@type":"ListItem","position":2,"name":"GPS Antenna & Speed Signal","item":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/gps-antenna/"}]},{"@type":"ImageObject","@id":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/#primaryimage","url":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png","contentUrl":"https://lemonrick.github.io/mazda3-bl-nva-sd8110-retrofit/assets/og-preview.png","width":1200,"height":630,"caption":"Mazda 3 BL 24-pin to Sanyo/TomTom NVA-SD8110 POWER 20-pin and SENSE 8-pin schematic connector pinout diagram"}]}</script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to main content</a>
+  <header class="header">
+    <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="4" y="8" width="28" height="20" rx="4"/><path d="M12 3v5m12-5v5M12 28v5m12-5v5M10 15h4m8 0h4M10 21h4m8 0h4"/></svg><div><h1>NVA-SD8110 GPS Antenna (Hirose GT5) &amp; Vehicle Speed Signal (VSS)</h1><p>SMA-to-GT5 aftermarket GPS antenna, Mazda pin 9 (1I) to SENSE pin 8, and field observations</p></div></div>
+    <a class="header-button header-link" href="../">Open interactive diagram</a>
+  </header>
+  <nav class="site-nav" aria-label="Site sections"><div class="site-nav-inner"><a href="../">Wiring Diagram</a><a href="../pinout/">Connector Pinouts</a><a href="../reverse-camera/">Reverse Camera</a><a href="../gps-antenna/" aria-current="page">GPS &amp; Speed (VSS)</a><a href="../retrofit-guide/">Retrofit Guide &amp; FAQ</a></div></nav>
+  <main id="content" class="doc-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../">Wiring Diagram</a></li><li aria-current="page">GPS Antenna &amp; Speed Signal</li></ol></nav>
+    <div class="doc-lead">
+      <p>Field observations from connecting an aftermarket GPS antenna via <strong>Hirose GT5</strong> and wiring the Mazda 3 BL <strong>vehicle speed signal (VSS)</strong> from <strong>Mazda pin 9 (1I)</strong> to <strong>SENSE pin 8</strong> on a Sanyo/TomTom NVA-SD8110.</p>
+    </div>
+
+    <section class="doc-card" id="gps-connector" aria-labelledby="gps-conn-heading">
+      <h2 id="gps-conn-heading">NVA-SD8110 GPS port (Hirose GT5) &amp; adapter setup</h2>
+      <div class="plug-route">Direct-fit Hirose GT5 GPS antenna <b>→</b> NVA-SD8110 GPS port<br>or Aftermarket Android SMA GPS antenna <b>→</b> SMA-to-Hirose GT5 adapter <b>→</b> NVA-SD8110 GPS port</div>
+      <ul class="doc-list">
+        <li><strong>Port identification:</strong> the GPS port on the rear of this NVA-SD8110 was identified as <strong>Hirose GT5</strong> with a visible centre pin (labelled <code>GPS</code> on the rear chassis).</li>
+        <li><strong>Working retrofit setup:</strong> this car reuses an aftermarket GPS antenna left over from a previous Android head unit, mounted under the plastic dashboard cover above the radio and connected via an <strong>SMA-to-Hirose GT5 adapter</strong>.</li>
+        <li><strong>Original kit reference:</strong> according to the <a href="https://download.tomtom.com/open/manuals/mazda/nva-sd8110/Full_Manual_EN.pdf" target="_blank" rel="noopener noreferrer">official TomTom/Mazda NVA-SD8110 owner's manual</a>, the factory navigation kit originally included its own GPS aerial and TomTom SD card.</li>
+        <li><strong>Separate AM/FM RADIO port:</strong> AM/FM radio reception uses the dedicated <code>RADIO</code> socket next to SENSE/GPS—do not confuse the GPS coaxial port with the radio aerial port. Never cut the GPS coaxial cable or apply 12 V to it.</li>
+        <li><strong>Unverified electrical specs:</strong> satellite reception confirms a working RF connection on this unit, but it does <em>not</em> establish the aftermarket antenna's supply voltage, impedance, gain, or long-term electrical compatibility. Verify connector mating and antenna specs on other installations.</li>
+      </ul>
+      <figure class="doc-photo"><a href="../images/sanyo-tomtom-rear-ports-reddit.jpg" target="_blank" rel="noopener noreferrer"><img src="../images/sanyo-tomtom-rear-ports-reddit.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Rear panel of Sanyo TomTom NVA-SD8110 showing labelled RADIO, SENSE, GPS, AV IN, POWER, and USB ports"></a><figcaption>Rear port layout of a Sanyo/TomTom navigation unit showing the labelled <strong>GPS</strong> (Hirose GT5), <strong>RADIO</strong>, and <strong>SENSE</strong> sockets (example photo from Reddit).</figcaption></figure>
+    </section>
+
+    <section class="doc-card" id="satellite-observations" aria-labelledby="sat-obs-heading">
+      <h2 id="sat-obs-heading">Observed GPS satellite reception &amp; clock behaviour</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Measured NVA-SD8110 GPS status screen readings in this 2010 Mazda 3 BL</caption>
+          <thead><tr><th scope="col">Test location</th><th scope="col">Active satellites</th><th scope="col">Displayed signal values</th><th scope="col">Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Beside an apartment building</td><td>4 active</td><td><code>36, 36, 32, 35</code></td><td>Antenna mounted under plastic dash cover above radio</td></tr>
+            <tr><td>Open sky area</td><td>7 active (+1 unused)</td><td><code>31, 37, 32, 36, 31, 23, 23</code> (unused: <code>28</code>)</td><td>Units are raw values shown by the head unit; absolute dB-Hz specs unverified</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>GPS clock offset:</strong> even before installing the TomTom SD card, the unit started displaying GPS-derived time once the antenna was connected, but the clock was <strong>one hour off</strong>. The <a href="https://download.tomtom.com/open/manuals/mazda/nva-sd8110/Full_Manual_EN.pdf" target="_blank" rel="noopener noreferrer">official owner's manual</a> notes that GPS time synchronisation can require a manual hour adjustment for your local time zone. Automatic daylight-saving (DST) switching on this unit has not yet been verified.</p>
+    </section>
+
+    <section class="doc-card" id="vss-wiring" aria-labelledby="vss-heading">
+      <h2 id="vss-heading">Vehicle Speed Signal (VSS): Mazda pin 9 (1I) → SENSE pin 8</h2>
+      <p>The NVA-SD8110 accepts a vehicle speed pulse on <strong>SENSE pin 8</strong>. On this 2010 Mazda 3 BL, the aftermarket Android donor harness originally had <strong>no wire populated at Mazda pin 9 (<code>1I</code>)</strong>.</p>
+      <div class="plug-route">Mazda 24-pin contact 9 (code 1I) <b>→</b> NVA-SD8110 SENSE pin 8</div>
+      <figure class="doc-schematic"><svg class="static-schematic-svg" viewBox="0 0 600 260" role="group" aria-label="SENSE · 8 pins, diagram view, rotation 0 degrees"><g transform="translate(300 130) rotate(0) scale(1 1) translate(-300 -130)"><rect class="connector-shell" x="90" y="55" width="420" height="160" rx="8"/><path class="connector-key" d="M250 55V31h100v24Z"/></g><g class="pin-group  interactive" role="button" tabindex="0" data-pin="sense:1" aria-label="SENSE pin 1: Camera video"><title>SENSE pin 1: Camera video</title><rect class="pin-cell" data-contact="sense-1" x="149" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="180" y="95">1</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 2: Original camera supply — unused here"><title>SENSE pin 2: Original camera supply — unused here</title><rect class="pin-cell" data-contact="sense-2" x="229" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="260" y="95">2</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 3: Original camera ground — unused here"><title>SENSE pin 3: Original camera ground — unused here</title><rect class="pin-cell" data-contact="sense-3" x="309" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="340" y="95">3</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 4: Parking brake — separate function"><title>SENSE pin 4: Parking brake — separate function</title><rect class="pin-cell" data-contact="sense-4" x="389" y="69.5" width="62" height="51" rx="3"/><text class="pin-label" x="420" y="95">4</text></g><g class="pin-group  interactive" role="button" tabindex="0" data-pin="sense:5" aria-label="SENSE pin 5: Video shield"><title>SENSE pin 5: Video shield</title><rect class="pin-cell" data-contact="sense-5" x="149" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="180" y="163">5</text></g><g class="pin-group  unused" role="img" aria-label="SENSE pin 6: Original camera ground — unused here"><title>SENSE pin 6: Original camera ground — unused here</title><rect class="pin-cell" data-contact="sense-6" x="229" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="260" y="163">6</text></g><g class="pin-group  interactive" role="button" tabindex="0" data-pin="sense:7" aria-label="SENSE pin 7: Switch on reverse"><title>SENSE pin 7: Switch on reverse</title><rect class="pin-cell" data-contact="sense-7" x="309" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="340" y="163">7</text></g><g class="pin-group active interactive" role="button" tabindex="0" data-pin="sense:8" aria-label="SENSE pin 8: Vehicle speed signal"><title>SENSE pin 8: Vehicle speed signal</title><rect class="pin-cell" data-contact="sense-8" x="389" y="137.5" width="62" height="51" rx="3"/><text class="pin-label" x="420" y="163">8</text></g><text class="active-marker" x="300" y="243">Selected pin 8</text></svg><figcaption>SENSE 8-pin schematic (key up) with pin 8 (vehicle speed input) highlighted. <a href="../?wire=vss">Inspect Mazda 9 → SENSE 8 in the interactive 2D/3D diagram</a>.</figcaption></figure>
+      <ul class="doc-list">
+        <li><strong>Verified result:</strong> after adding a terminal to empty donor cavity Mazda pin 9 and wiring it to SENSE pin 8, the TomTom navigation screen reliably displays live driving speed and overall map tracking became more stable—confirming that this 2010 Mazda 3 BL supplies a usable speed signal on pin 9.</li>
+        <li><strong>Donor harness tip:</strong> aftermarket Android adapters typically leave Mazda cavity 9 unpopulated, so plan to add a properly crimped terminal when assembling your adapter.</li>
+      </ul>
+    </section>
+
+    <section class="doc-card" id="gps-jumps" aria-labelledby="gps-jumps-heading">
+      <h2 id="gps-jumps-heading">Known issue: occasional GPS position jumps &amp; EPT notes</h2>
+      <p>Even with 7 satellites locked and the vehicle speed signal working, <strong>map position still occasionally jumps</strong>. Current facts and next diagnostic checks:</p>
+      <ul class="doc-list">
+        <li><strong>EPT (Enhanced Positioning Technology):</strong> the official TomTom manual describes EPT as estimating vehicle position when GPS signal is temporarily lost, but documents no user calibration procedure for a retrofit. It has <em>not</em> been established whether EPT causes the position jumps.</li>
+        <li><strong>Possible antenna placement checks:</strong> testing the antenna on top of the dashboard directly under the windscreen (instead of under the plastic cover) and comparing satellite signal readings in the same locations.</li>
+        <li><strong>OEM Mazda GPS aerial:</strong> testing an original Mazda/TomTom GT5 antenna remains a comparison option, though its improvement over the aftermarket antenna is currently unmeasured.</li>
+      </ul>
+    </section>
+
+    <nav class="next-links" aria-label="Related guides">
+      <a href="../reverse-camera/">← Reverse Camera Wiring &amp; Hidden Menu</a>
+      <a href="../retrofit-guide/">Next: Complete Retrofit Guide, Compatibility &amp; Troubleshooting →</a>
+    </nav>
+    <footer>
+      <p>Independent Mazda 3 BL (non-Bose) NVA-SD8110 retrofit documentation. Source diagram: <a href="https://www.mazdaspeed.pl/forum/viewtopic.php?t=178801" target="_blank" rel="noopener noreferrer">MazdaSpeed forum discussion</a>. See <a href="../retrofit-guide/#sources-and-attribution">full sources and attribution</a> or the <a href="https://github.com/lemonrick/mazda3-bl-nva-sd8110-retrofit" target="_blank" rel="noopener noreferrer">GitHub repository</a>.</p>
+      <p class="footer-links"><a href="../">Wiring Diagram</a> · <a href="../pinout/">Pinouts</a> · <a href="../reverse-camera/">Reverse Camera</a> · <a href="../gps-antenna/">GPS &amp; VSS</a> · <a href="../retrofit-guide/">Retrofit Guide</a></p>
+    </footer>
+  </main>
+</body>
+</html>
